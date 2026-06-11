@@ -1,0 +1,17 @@
+build/
+build-*/
+backup/
+.vs/
+.vscode/
+*.user
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+*.log
